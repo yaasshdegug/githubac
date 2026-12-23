@@ -1,14 +1,11 @@
-name: pushname
-on: 
-    push:
-        branches:
-          - main
-    pull_request:
-        branches:
-          - main
+name: newcode
+on: push
+env:
+ App_name: toys
+ 
 jobs:
-  pushjob: 
-    runs-on: ubuntu-latest
-    steps: 
-      - name: pushstep
-        run: echo "Hello vcube boyssss"
+ j1:
+  runs-on: ubuntu-latest
+  steps:
+   - name: firststep
+     run: echo "hello $App_name"
