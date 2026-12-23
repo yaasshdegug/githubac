@@ -1,20 +1,15 @@
-name: newcode
-on: 
- workflow_dispatch:
-  inputs:
-    environments:
-      description: Env_variables
-      required: true
-      default: dev
-      type: choice
-      options:
-        - prod
-        - uat
-        - test
+name: yash
+on: push
+env:
+ app_name: gameofthrones
 jobs:
-  j1:
+  nedstark:
    runs-on: ubuntu-latest
+   env:
+     app_name: house of dragons
    steps:
-    - name: firststep
-      run: |
-        echo "department: ${{ inputs.environments }}"
+     - name: sequel
+       env:
+         app_name: lanisters
+       run: echo "hello got $app_name"
+   
