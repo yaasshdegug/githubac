@@ -5,12 +5,13 @@ on:
     environments:
       description: Env_variables
       required: true
-      default: dev
-      # type: choice
-      # options:
-      #   - prod
-      #   - uat
-      #   - test
+      # default: dev
+      type: choice
+      options:
+        - prod
+        - uat
+        - test
+        - dev
 jobs:
   j1:
    runs-on: ubuntu-latest
