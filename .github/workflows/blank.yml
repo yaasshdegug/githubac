@@ -1,15 +1,13 @@
 name: newcode
-on: push
-env:
- App_name: toys
- 
+on: 
+ push:
+  inputs:
+    environments:
+      description: Env_variables
+      required: true
+      default: dev
 jobs:
- j1:
-  env: 
-   App_name: games
-  runs-on: ubuntu-latest
-  steps:
-   - name: firststep
-     env:
-       App_name: Game of Thrones
-     run: echo "hello $App_name"
+  j1:
+   runs-on: ubuntu-latest
+   steps:
+     run: echo "department: {{ inputs.environments }}"
