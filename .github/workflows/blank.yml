@@ -1,6 +1,6 @@
 name: newcode
 on: 
- push:
+ workflow_dispatch:
   inputs:
     environments:
       description: Env_variables
@@ -11,4 +11,5 @@ jobs:
    runs-on: ubuntu-latest
    steps:
     - name: firststep
-      run: echo "department: ${{ inputs.environments }}"
+      run: |
+        echo "department: ${{ inputs.environments }}"
