@@ -5,6 +5,8 @@ env:
  
 jobs:
  j1:
+  env: 
+   App_name: games
   runs-on: ubuntu-latest
   steps:
    - name: firststep
