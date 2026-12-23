@@ -6,6 +6,11 @@ on:
       description: Env_variables
       required: true
       default: dev
+      type: choice
+      options:
+        - prod
+        - uat
+        - test
 jobs:
   j1:
    runs-on: ubuntu-latest
