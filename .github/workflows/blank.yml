@@ -10,4 +10,5 @@ jobs:
   j1:
    runs-on: ubuntu-latest
    steps:
-     run: echo "department: ${{ inputs.environments }}"
+    - name: firststep
+      run: echo "department: ${{ inputs.environments }}"
