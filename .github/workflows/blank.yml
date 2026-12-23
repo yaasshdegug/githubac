@@ -10,4 +10,6 @@ jobs:
   runs-on: ubuntu-latest
   steps:
    - name: firststep
+     env:
+       App_name: Game of Thrones
      run: echo "hello $App_name"
